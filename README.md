@@ -22,7 +22,7 @@ El proyecto está hecho con **NetBeans** (Ant), así que lo más cómodo es abri
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/TuUsuario/AceptaElReto.git
+   git clone https://github.com/AndresAngZieg/AceptaElReto.git
    ```
 2. En NetBeans: **File → Open Project** y selecciona la carpeta clonada.
 3. Abre el archivo del ejercicio que quieras y ejecútalo con **Run File** (`Shift + F6`).
