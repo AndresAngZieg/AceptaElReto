@@ -7,18 +7,14 @@ Colección de soluciones en **Java** a problemas de la plataforma [Acepta el Ret
 Este repositorio es un cuaderno de práctica, no un conjunto de soluciones de referencia:
 
 - Algunos ejercicios **no están terminados**.
-- Las soluciones que sí funcionan **no son necesariamente las más óptimas**: priorizo que sean claras y que den el resultado correcto antes que el rendimiento.
-- Es posible que algún caso límite no esté cubierto, por lo que no todas pasarían el juez online.
+- Las soluciones que sí funcionan **no son necesariamente las más óptimas**.
+- Todas las terminadas pasan el juez online.
 
 Si ves algo mejorable, ¡las sugerencias son bienvenidas!
 
 ## Ejercicios
 
 Las soluciones están en [`src/aceptaelreto`](src/aceptaelreto). El número al final del nombre de cada archivo es el **ID del problema** en Acepta el Reto.
-
-### Sin terminar
-
-- *(añade aquí los que no estén acabados, por ejemplo: Ascensor (156))*
 
 ## Cómo ejecutarlos
 
