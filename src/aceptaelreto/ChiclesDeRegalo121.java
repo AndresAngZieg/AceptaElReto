@@ -52,7 +52,7 @@ public class ChiclesDeRegalo121 {
                 contador = 0;
                 envoltoriosRestantes = 0;
                 
-                // Mientras los chicles que tengo más los envoltorios
+                // Mientras los chicles que tengo mï¿½s los envoltorios
                 // que no pude intercambiar en pasos anteriores
                 // sean >= que los envoltorios que me hacen falta
                 // para hacer un intercambio, sigo trabajando.
@@ -70,4 +70,4 @@ public class ChiclesDeRegalo121 {
 */
 
 
-//Si el input es 5 0 10, el programa da 10 0 y debría dar 10 10
+//Si el input es 5 0 10, el programa da 10 0 y debrï¿½a dar 10 10

@@ -46,3 +46,11 @@ public class ADibujarHexagonos150 {
         }
     }
 }
+
+/*
+2 @
+6 ]
+5 *
+3 +
+0 0
+*/
