@@ -8,15 +8,15 @@ public class Acronimos694 {
     private static String getAcronimo(String frase) {
         Scanner in = new Scanner(frase);
         String palabra;
-        String acronimo = "";
+        StringBuilder sb = new StringBuilder();
         
         while (in.hasNext()) {
             palabra = in.next();
             if (Character.isUpperCase(palabra.charAt(0))) {
-                acronimo += palabra.charAt(0);
+                sb.append(palabra.charAt(0));
             }
         }
-        return acronimo;
+        return sb.toString();
     }
 
     public static void main(String[] args) {
