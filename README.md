@@ -1,6 +1,6 @@
 # Acepta el Reto
 
-Colección de soluciones en **Java** a problemas de la plataforma [Acepta el Reto](https://aceptaelreto.com/), resueltos como parte de mi formación en DAM.
+Colección de soluciones en **Java** a problemas de la plataforma [Acepta el Reto](https://aceptaelreto.com/), resueltos.
 
 ## Aviso
 
