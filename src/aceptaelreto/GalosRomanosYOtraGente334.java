@@ -42,40 +42,40 @@ public class GalosRomanosYOtraGente334 {
 
     private static String getOrigen(String nombre) {
         int contadorCoincidencias = 0;
-        String origen;
+        String origen = " ";
         if (esGalo(nombre)) {
             origen = "GALO";
             contadorCoincidencias++;
-        } else if (esRomano(nombre)) {
+        } if (esRomano(nombre)) {
             origen = "ROMANO";
             contadorCoincidencias++;
-        } else if (esGodo(nombre)) {
+        } if (esGodo(nombre)) {
             origen = "GODO";
             contadorCoincidencias++;
-        } else if (esGriego(nombre)) {
+        } if (esGriego(nombre)) {
             origen = "GRIEGO";
             contadorCoincidencias++;
-        } else if (esNormando(nombre)) {
-            origen = "NORMANO";
+        } if (esNormando(nombre)) {
+            origen = "NORMANDO";
             contadorCoincidencias++;
-        } else if (esBreton(nombre)) {
+        } if (esBreton(nombre)) {
             origen = "BRETON";
             contadorCoincidencias++;
-        } else if (esHispano(nombre)) {
+        } if (esHispano(nombre)) {
             origen = "HISPANO";
             contadorCoincidencias++;
-        } else if (esIndio(nombre)) {
+        } if (esIndio(nombre)) {
             origen = "INDIO";
             contadorCoincidencias++;
         } if (esPicto(nombre)) {
             origen = "PICTO";
             contadorCoincidencias++;
-        } else {
-            origen = "PLUS ULTRA";
         }
 
         if (contadorCoincidencias >= 2) {
             return "MULATO";
+        } else if (contadorCoincidencias <= 0){
+            return "PLUS ULTRA";
         } else {
             return origen;
         }
